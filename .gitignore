@@ -18,10 +18,8 @@ migrate_working_dir/
 *.iws
 .idea/
 
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
+# VS Code (uncomment if you don’t want to track settings)
+.vscode/
 
 # Flutter/Dart/Pub related
 **/doc/api/
@@ -43,4 +41,18 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Vercel
 .vercel
+
+# Ignore local Java installations (not needed in repo)
+java-1.8.0-openjdk-*/
+
+# macOS
+*.xcuserstate
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
