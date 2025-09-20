@@ -1,0 +1,126 @@
+name: flutter_application_1
+description: A new Flutter project
+
+publish_to: 'none' # keep this
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  supabase_flutter: ^2.10.0
+  flutter_dotenv: ^5.2.1
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.0
+  shared_preferences: ^2.2.3
+  google_maps_flutter: ^2.12.3
+  flutter_map_marker_popup: 6.1.2
+  weather_icons: ^3.0.0
+  device_preview: ^1.2.0
+  lottie: ^2.4.0
+  http: ^1.1.0
+  hugeicons: ^0.0.1
+  dio: ^5.0.0
+  flutter_riverpod: ^1.0.3+1
+  freezed_annotation: ^2.1.0
+  cached_network_image: ^3.0.0 
+  url_launcher: ^6.2.0
+  logger: ^2.3.0
+  flutter_localizations:
+    sdk: flutter 
+  intl: ^0.19.0 
+  flutter_gen: ^5.10.0
+  syncfusion_flutter_pdfviewer: ^24.1.41
+  flutter_markdown: ^0.7.3+1
+  flame: ^1.30.1
+  flame_audio: ^2.0.0
+  image_picker: ^1.1.0
+  flutter_animate: ^4.5.0
+  carousel_slider: ^5.1.1
+  audioplayers: ^6.5.1
+  
+
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: any
+  freezed: ^2.0.4
+  flutter_launcher_icons: ^0.11.0
+ 
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/app_icon.jpg"
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/Pine_Tree_BG.png
+    - assets/.env
+    - assets/images/product1.jpg
+    - assets/images/product2.jpg
+    - assets/images/product3.jpg
+    
+    - assets/images/AI.png
+    - assets/images/carbon_f.jpg
+    - assets/images/green_and_white.jpg
+    - assets/images/take_ation.jpg
+    - assets/images/the_globe.jpg
+    - assets/images/olive.jpg
+    - assets/animations/light_bulb.json
+    - assets/images/eco_blanc.png
+    - assets/images/google_logo.png
+    - assets/images/default_profile.png
+    - assets/images/weather_bg.png
+    - assets/images/recycle_screen.jpg
+    - assets/images/bottle.png
+    - assets/images/bin.png
+    - assets/images/trash.png
+    - assets/images/can.png
+    - assets/images/paper.png
+    - assets/images/compost.png
+    - assets/images/paper.png
+    - assets/images/plastic.jpg
+    - assets/images/glass.jpg
+    - assets/images/organic.jpg
+    - assets/images/metal.jpg
+    - assets/images/ewaste.jpg
+    - assets/images/apple_core.png
+    - assets/images/student_account_bg.png
+    - assets/images/weather_back.png
+    - assets/images/corporate_bg.png
+    - assets/images/product_placeholder.png
+    - assets/policies/constitution_consolidated.pdf
+    - assets/policies/convention_of_biodiversity.pdf
+    - assets/policies/energy_policy.pdf
+    - assets/policies/environmental_management_act.pdf
+    - assets/policies/national_development_strategy_presentation_nds1_1.pdf
+    - assets/policies/national_renewable_energy_policy_nrep_9808d212ad4e558d4a4adafba28d36ba.pdf
+    - assets/policies/zim_constitution.pdf
+    - assets/policies/zimbabwe_climate_policy.pdf
+    - assets/policies/zimbabwe_national_biodiversity_strategy_and_action_plan.pdf
+    - assets/policies/zimbabwe_national_climate_change_response_strategy.pdf
+    - assets/policies/zimbabwe_ndc3_0_country_statement_2025_35.pdf
+    - assets/policies/
+    - assets/audio/correct.mp3
+    - assets/audio/wrong.mp3
+    - assets/audio/drop.mp3
+
+
+
+
+
+
+
+
+
+
